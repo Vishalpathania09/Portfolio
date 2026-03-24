@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishal Pathania | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #020617;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+}
+
+nav a {
+  color: #38bdf8;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+section {
+  padding: 60px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #1e293b;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #38bdf8;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div><b>Vishal</b></div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Hi, I'm <span>Vishal</span></h1>
+  <p id="typing"></p>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Frontend developer passionate about building clean and interactive web interfaces using HTML, CSS, and JavaScript.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>HTML & CSS responsive design</p>
+      <button onclick="alert('Add GitHub link here')">View</button>
+    </div>
+
+    <div class="card">
+      <h3>Emotion Detection</h3>
+      <p>Python + OpenCV</p>
+      <button onclick="alert('Add GitHub link here')">View</button>
+    </div>
+
+    <div class="card">
+      <h3>Heart Disease ML</h3>
+      <p>Machine Learning</p>
+      <button onclick="alert('Add GitHub link here')">View</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: Vishalpathania200.vp@gmail.com</p>
+  <p>Phone: +91 6283709350</p>
+</section>
+
+<footer>
+  <p>© 2026 Vishal Pathania</p>
+</footer>
+
+<script>
+// Typing effect
+const text = "Frontend Developer | Open to Internship";
+let i = 0;
+
+function typing() {
+  if (i < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 50);
+  }
+}
+
+typing();
+</script>
+
+</body>
+</html>
